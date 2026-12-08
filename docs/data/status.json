@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
   "model_version": "noroshi-3.0.0",
-  "updated_at": "2026-12-07T22:46:47.664635Z",
+  "updated_at": "2026-12-08T21:19:07.290803Z",
   "health": "healthy",
   "message": "pipeline completed",
   "valid_tickers": 10,
   "configured_tickers": 10,
-  "archive": "data/predictions_v2/2026-12-07_e2c85dfab166.json",
-  "data_signature": "e2c85dfab1660c7b089743fb2c9be2e26515e36a3d5d1f505a5108fa49354770",
+  "archive": "data/predictions_v2/2026-12-08_4031edba6924.json",
+  "data_signature": "4031edba692426dfc35445d73ee90462fe5982f8e7b06f7fdba34d54f8d12842",
   "warnings": [],
   "tickers": [
     {
@@ -16,7 +16,7 @@
       "status": "fresh",
       "source": "download",
       "rows": 1254,
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "age_days": 0,
       "error": null
     },
@@ -26,7 +26,7 @@
       "status": "fresh",
       "source": "download",
       "rows": 1254,
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "age_days": 0,
       "error": null
     },
@@ -36,7 +36,7 @@
       "status": "fresh",
       "source": "download",
       "rows": 1254,
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "age_days": 0,
       "error": null
     },
@@ -46,7 +46,7 @@
       "status": "fresh",
       "source": "download",
       "rows": 1254,
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "age_days": 0,
       "error": null
     },
@@ -56,7 +56,7 @@
       "status": "fresh",
       "source": "download",
       "rows": 1254,
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "age_days": 0,
       "error": null
     },
@@ -66,7 +66,7 @@
       "status": "fresh",
       "source": "download",
       "rows": 1221,
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "age_days": 1,
       "error": null
     },
@@ -76,7 +76,7 @@
       "status": "fresh",
       "source": "download",
       "rows": 1221,
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "age_days": 1,
       "error": null
     },
@@ -86,7 +86,7 @@
       "status": "fresh",
       "source": "download",
       "rows": 1221,
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "age_days": 1,
       "error": null
     },
@@ -96,7 +96,7 @@
       "status": "fresh",
       "source": "download",
       "rows": 1221,
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "age_days": 1,
       "error": null
     },
@@ -106,7 +106,7 @@
       "status": "fresh",
       "source": "download",
       "rows": 1221,
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "age_days": 1,
       "error": null
     }

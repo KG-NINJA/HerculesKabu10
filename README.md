@@ -3,26 +3,26 @@
 Auditable next-session stock direction research pipeline for five US and five Japanese equities.
 
 - Status: **healthy**
-- Generated: **2026-12-07T22:46:47.664635Z**
-- Expanding time-series validation accuracy: **48.6%**
+- Generated: **2026-12-08T21:19:07.290803Z**
+- Expanding time-series validation accuracy: **49.2%**
 - Persistence baseline: **49.7%**
-- Live 90-day direction accuracy: **48.9%** (593 evaluated)
+- Live 90-day direction accuracy: **48.5%** (592 evaluated)
 - Dashboard: <https://kg-ninja.github.io/HerculesKabu10/>
 
 ## Latest official forecast
 
 | Ticker | Data as-of | Direction | Estimated return | Model confidence | Walk-forward | Baseline | Research signal |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| 6758.T | 2026-12-07 | DOWN | -0.42% | 59.5% | 51.0% | 52.0% | HOLD |
-| 6861.T | 2026-12-07 | UP | +0.20% | 53.1% | 53.5% | 49.5% | HOLD |
-| 7203.T | 2026-12-07 | DOWN | -0.11% | 56.7% | 46.0% | 52.5% | HOLD |
-| 8035.T | 2026-12-07 | DOWN | -1.05% | 67.3% | 46.5% | 47.0% | HOLD |
-| 9984.T | 2026-12-07 | UP | +1.25% | 60.7% | 45.5% | 48.5% | HOLD |
-| AAPL | 2026-12-07 | DOWN | -0.05% | 51.6% | 51.5% | 45.0% | HOLD |
-| GOOGL | 2026-12-07 | UP | +0.21% | 58.7% | 46.0% | 47.0% | HOLD |
-| MSFT | 2026-12-07 | DOWN | -0.05% | 52.2% | 52.5% | 47.5% | HOLD |
-| NVDA | 2026-12-07 | UP | +0.26% | 52.4% | 45.0% | 55.5% | HOLD |
-| TSLA | 2026-12-07 | UP | +1.89% | 75.8% | 49.0% | 52.5% | HOLD |
+| 6758.T | 2026-12-08 | DOWN | -0.47% | 62.5% | 55.5% | 52.5% | SELL |
+| 6861.T | 2026-12-08 | DOWN | -0.13% | 55.1% | 52.0% | 49.5% | HOLD |
+| 7203.T | 2026-12-08 | UP | +0.20% | 59.7% | 48.0% | 52.0% | HOLD |
+| 8035.T | 2026-12-08 | DOWN | -1.16% | 63.4% | 49.0% | 47.0% | HOLD |
+| 9984.T | 2026-12-08 | DOWN | -1.23% | 62.4% | 46.5% | 48.0% | HOLD |
+| AAPL | 2026-12-08 | UP | +0.48% | 69.8% | 51.0% | 45.0% | BUY |
+| GOOGL | 2026-12-08 | DOWN | -0.13% | 54.1% | 45.5% | 47.0% | HOLD |
+| MSFT | 2026-12-08 | UP | +0.37% | 56.6% | 50.0% | 47.5% | HOLD |
+| NVDA | 2026-12-08 | UP | +1.05% | 61.3% | 45.5% | 55.5% | HOLD |
+| TSLA | 2026-12-08 | UP | +1.22% | 67.2% | 49.0% | 53.0% | HOLD |
 
 ## Reliability policy
 
