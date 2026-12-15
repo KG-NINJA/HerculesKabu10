@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
   "model_version": "noroshi-3.0.0",
-  "updated_at": "2026-12-12T02:24:25.939972Z",
+  "updated_at": "2026-12-15T06:32:45.499670Z",
   "health": "healthy",
   "message": "pipeline completed",
   "valid_tickers": 10,
   "configured_tickers": 10,
-  "archive": "data/predictions_v2/2026-12-11_75c381feed9c.json",
-  "data_signature": "75c381feed9c258ddc6af36cfebca571d5a2be12b7a68d17d8a93616184e8e75",
+  "archive": "data/predictions_v2/2026-12-14_7805fdddbc64.json",
+  "data_signature": "7805fdddbc643fe1078e29412a9ce874270f653c3e4058ed47c25591b13c435e",
   "warnings": [],
   "tickers": [
     {
@@ -15,9 +15,9 @@
       "market": "US",
       "status": "fresh",
       "source": "download",
-      "rows": 1255,
-      "as_of": "2026-12-11",
-      "age_days": 0,
+      "rows": 1254,
+      "as_of": "2026-12-14",
+      "age_days": 1,
       "error": null
     },
     {
@@ -25,9 +25,9 @@
       "market": "US",
       "status": "fresh",
       "source": "download",
-      "rows": 1255,
-      "as_of": "2026-12-11",
-      "age_days": 0,
+      "rows": 1254,
+      "as_of": "2026-12-14",
+      "age_days": 1,
       "error": null
     },
     {
@@ -35,9 +35,9 @@
       "market": "US",
       "status": "fresh",
       "source": "download",
-      "rows": 1255,
-      "as_of": "2026-12-11",
-      "age_days": 0,
+      "rows": 1254,
+      "as_of": "2026-12-14",
+      "age_days": 1,
       "error": null
     },
     {
@@ -45,9 +45,9 @@
       "market": "US",
       "status": "fresh",
       "source": "download",
-      "rows": 1255,
-      "as_of": "2026-12-11",
-      "age_days": 0,
+      "rows": 1254,
+      "as_of": "2026-12-14",
+      "age_days": 1,
       "error": null
     },
     {
@@ -55,9 +55,9 @@
       "market": "US",
       "status": "fresh",
       "source": "download",
-      "rows": 1255,
-      "as_of": "2026-12-11",
-      "age_days": 0,
+      "rows": 1254,
+      "as_of": "2026-12-14",
+      "age_days": 1,
       "error": null
     },
     {
@@ -65,8 +65,8 @@
       "market": "JP",
       "status": "fresh",
       "source": "download",
-      "rows": 1221,
-      "as_of": "2026-12-11",
+      "rows": 1220,
+      "as_of": "2026-12-14",
       "age_days": 1,
       "error": null
     },
@@ -75,8 +75,8 @@
       "market": "JP",
       "status": "fresh",
       "source": "download",
-      "rows": 1221,
-      "as_of": "2026-12-11",
+      "rows": 1220,
+      "as_of": "2026-12-14",
       "age_days": 1,
       "error": null
     },
@@ -85,8 +85,8 @@
       "market": "JP",
       "status": "fresh",
       "source": "download",
-      "rows": 1221,
-      "as_of": "2026-12-11",
+      "rows": 1220,
+      "as_of": "2026-12-14",
       "age_days": 1,
       "error": null
     },
@@ -95,8 +95,8 @@
       "market": "JP",
       "status": "fresh",
       "source": "download",
-      "rows": 1221,
-      "as_of": "2026-12-11",
+      "rows": 1220,
+      "as_of": "2026-12-14",
       "age_days": 1,
       "error": null
     },
@@ -105,8 +105,8 @@
       "market": "JP",
       "status": "fresh",
       "source": "download",
-      "rows": 1221,
-      "as_of": "2026-12-11",
+      "rows": 1220,
+      "as_of": "2026-12-14",
       "age_days": 1,
       "error": null
     }
