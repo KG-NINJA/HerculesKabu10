@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
   "model_version": "noroshi-3.0.0",
-  "updated_at": "2026-12-25T16:31:00.202701Z",
+  "updated_at": "2026-12-28T19:58:56.168657Z",
   "health": "healthy",
   "message": "pipeline completed",
   "valid_tickers": 10,
   "configured_tickers": 10,
-  "archive": "data/predictions_v2/2026-12-25_e85b13f77058.json",
-  "data_signature": "e85b13f770586d7f9177fd7ae8db0f63ceb13ae0785fa3c8627aa5faf1b28214",
+  "archive": "data/predictions_v2/2026-12-28_6846961d277c.json",
+  "data_signature": "6846961d277ceca7327bb9e604b1a946e2f726756e87125b59a8e3b791761fd7",
   "warnings": [],
   "tickers": [
     {
@@ -15,9 +15,9 @@
       "market": "US",
       "status": "fresh",
       "source": "download",
-      "rows": 1255,
+      "rows": 1254,
       "as_of": "2026-12-24",
-      "age_days": 1,
+      "age_days": 4,
       "error": null
     },
     {
@@ -25,9 +25,9 @@
       "market": "US",
       "status": "fresh",
       "source": "download",
-      "rows": 1255,
+      "rows": 1254,
       "as_of": "2026-12-24",
-      "age_days": 1,
+      "age_days": 4,
       "error": null
     },
     {
@@ -35,9 +35,9 @@
       "market": "US",
       "status": "fresh",
       "source": "download",
-      "rows": 1255,
+      "rows": 1254,
       "as_of": "2026-12-24",
-      "age_days": 1,
+      "age_days": 4,
       "error": null
     },
     {
@@ -45,9 +45,9 @@
       "market": "US",
       "status": "fresh",
       "source": "download",
-      "rows": 1255,
+      "rows": 1254,
       "as_of": "2026-12-24",
-      "age_days": 1,
+      "age_days": 4,
       "error": null
     },
     {
@@ -55,9 +55,9 @@
       "market": "US",
       "status": "fresh",
       "source": "download",
-      "rows": 1255,
+      "rows": 1254,
       "as_of": "2026-12-24",
-      "age_days": 1,
+      "age_days": 4,
       "error": null
     },
     {
@@ -66,7 +66,7 @@
       "status": "fresh",
       "source": "download",
       "rows": 1221,
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-28",
       "age_days": 1,
       "error": null
     },
@@ -76,7 +76,7 @@
       "status": "fresh",
       "source": "download",
       "rows": 1221,
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-28",
       "age_days": 1,
       "error": null
     },
@@ -86,7 +86,7 @@
       "status": "fresh",
       "source": "download",
       "rows": 1221,
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-28",
       "age_days": 1,
       "error": null
     },
@@ -96,7 +96,7 @@
       "status": "fresh",
       "source": "download",
       "rows": 1221,
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-28",
       "age_days": 1,
       "error": null
     },
@@ -106,7 +106,7 @@
       "status": "fresh",
       "source": "download",
       "rows": 1221,
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-28",
       "age_days": 1,
       "error": null
     }
