@@ -3,10 +3,10 @@
 Auditable next-session stock direction research pipeline for five US and five Japanese equities.
 
 - Status: **healthy**
-- Generated: **2026-12-30T16:57:55.900598Z**
-- Expanding time-series validation accuracy: **51.2%**
-- Persistence baseline: **49.7%**
-- Live 90-day direction accuracy: **49.2%** (594 evaluated)
+- Generated: **2026-12-31T17:07:41.243249Z**
+- Expanding time-series validation accuracy: **50.3%**
+- Persistence baseline: **49.9%**
+- Live 90-day direction accuracy: **49.4%** (589 evaluated)
 - Dashboard: <https://kg-ninja.github.io/HerculesKabu10/>
 
 ## Latest official forecast
@@ -18,11 +18,11 @@ Auditable next-session stock direction research pipeline for five US and five Ja
 | 7203.T | 2026-12-30 | UP | +0.29% | 62.5% | 52.0% | 52.0% | BUY |
 | 8035.T | 2026-12-30 | UP | +0.65% | 61.2% | 47.0% | 46.5% | HOLD |
 | 9984.T | 2026-12-30 | UP | +0.97% | 65.6% | 46.5% | 47.0% | HOLD |
-| AAPL | 2026-12-29 | DOWN | -0.10% | 54.0% | 52.0% | 45.0% | HOLD |
-| GOOGL | 2026-12-29 | DOWN | -0.33% | 60.5% | 50.5% | 48.0% | SELL |
-| MSFT | 2026-12-29 | UP | +0.05% | 52.4% | 50.0% | 49.0% | HOLD |
-| NVDA | 2026-12-29 | DOWN | -0.74% | 59.0% | 47.0% | 55.0% | HOLD |
-| TSLA | 2026-12-29 | DOWN | -0.31% | 55.8% | 55.5% | 54.0% | HOLD |
+| AAPL | 2026-12-30 | DOWN | -0.05% | 51.4% | 50.5% | 45.5% | HOLD |
+| GOOGL | 2026-12-30 | DOWN | -0.44% | 67.5% | 49.5% | 48.5% | HOLD |
+| MSFT | 2026-12-30 | DOWN | -0.23% | 56.9% | 47.5% | 49.0% | HOLD |
+| NVDA | 2026-12-30 | DOWN | -0.43% | 55.7% | 47.0% | 55.5% | HOLD |
+| TSLA | 2026-12-30 | UP | +0.25% | 52.8% | 51.5% | 54.0% | HOLD |
 
 ## Reliability policy
 
