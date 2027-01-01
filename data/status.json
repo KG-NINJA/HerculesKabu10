@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
   "model_version": "noroshi-3.0.0",
-  "updated_at": "2026-12-31T17:07:41.243249Z",
+  "updated_at": "2027-01-01T17:18:40.469800Z",
   "health": "healthy",
   "message": "pipeline completed",
   "valid_tickers": 10,
   "configured_tickers": 10,
-  "archive": "data/predictions_v2/2026-12-30_3442460fa2b6.json",
-  "data_signature": "3442460fa2b6432beea80a78649c36ad931925ab66d46ed0883b5ed46b403937",
+  "archive": "data/predictions_v2/2026-12-31_e58239b8af56.json",
+  "data_signature": "e58239b8af5625765423047cd340136fa7fb789e2f01650d7c6323eff2b7a179",
   "warnings": [],
   "tickers": [
     {
@@ -16,7 +16,7 @@
       "status": "fresh",
       "source": "download",
       "rows": 1254,
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "age_days": 1,
       "error": null
     },
@@ -26,7 +26,7 @@
       "status": "fresh",
       "source": "download",
       "rows": 1254,
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "age_days": 1,
       "error": null
     },
@@ -36,7 +36,7 @@
       "status": "fresh",
       "source": "download",
       "rows": 1254,
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "age_days": 1,
       "error": null
     },
@@ -46,7 +46,7 @@
       "status": "fresh",
       "source": "download",
       "rows": 1254,
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "age_days": 1,
       "error": null
     },
@@ -56,7 +56,7 @@
       "status": "fresh",
       "source": "download",
       "rows": 1254,
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "age_days": 1,
       "error": null
     },
@@ -67,7 +67,7 @@
       "source": "download",
       "rows": 1221,
       "as_of": "2026-12-30",
-      "age_days": 2,
+      "age_days": 3,
       "error": null
     },
     {
@@ -77,7 +77,7 @@
       "source": "download",
       "rows": 1221,
       "as_of": "2026-12-30",
-      "age_days": 2,
+      "age_days": 3,
       "error": null
     },
     {
@@ -87,7 +87,7 @@
       "source": "download",
       "rows": 1221,
       "as_of": "2026-12-30",
-      "age_days": 2,
+      "age_days": 3,
       "error": null
     },
     {
@@ -97,7 +97,7 @@
       "source": "download",
       "rows": 1221,
       "as_of": "2026-12-30",
-      "age_days": 2,
+      "age_days": 3,
       "error": null
     },
     {
@@ -107,7 +107,7 @@
       "source": "download",
       "rows": 1221,
       "as_of": "2026-12-30",
-      "age_days": 2,
+      "age_days": 3,
       "error": null
     }
   ]
